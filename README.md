@@ -89,7 +89,7 @@ Calculates total disk head movement for each algorithm.
 ```text
 OS-Resource-Management-Simulator/
 │
-├── Rahul_os_capstone_.ipynb
+├── krish_os_capstone_.ipynb
 │
 └── README.md
 ```
